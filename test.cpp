@@ -203,9 +203,9 @@ int main(){
 //*/
 /*
     cal_anim_x_extrem(
-        ZombieType::JackInTheBox, 2000, 1
+        ZombieType::Imp, 2000, 1
     );
-*/
+//*/
 
 
 /*

@@ -29,6 +29,7 @@ enum class ZombieType {
     ZombieDance, // dance
     PoleVaulting_Walk, 
     DolphinRider_Swim,
+    Imp,
     Unknown
 };
 
@@ -102,6 +103,7 @@ public:
             case ZombieType::DuckyTube2:  
             case ZombieType::PoleVaulting_Walk: 
             case ZombieType::DolphinRider_Swim:
+            case ZombieType::Imp:
             case ZombieType::ZombieDance:   speed = {double(0.23f), double(0.37f)}; break;
 
             case ZombieType::Zomboni:       speed = {double(100.0f), double(100.0f)}; break;
@@ -142,6 +144,7 @@ public:
             case ZombieType::PoleVaulting_Walk:
             case ZombieType::Football:      
             case ZombieType::Digger:        
+            case ZombieType::Imp:        
             case ZombieType::Dancing:       atk = {50, 70}; break;
 
             case ZombieType::Zomboni:   
@@ -395,6 +398,18 @@ public:
                 };
                 begin_frame = 454;
                 set_anim();break;
+            case ZombieType::Imp:
+                _ground = {
+                    -59.8f,
+                    -56.5f, -53.2f, -49.9f, -47.8f, -45.7f, -43.5f, -40.3f,
+                    -37.1f, -33.9f, -33.0f, -32.2f, -31.3f, -30.4f, -28.7f,
+                    -26.9f, -25.2f, -21.3f, -17.4f, -13.5f, -12.3f, -11.2f,
+                    -10.0f, -7.8f, -5.5f, -3.3f, -2.2f, -1.1f, -0.1f,
+                    0.9f, 1.6f, 2.4f, 3.1f
+                };
+                begin_frame = 0;
+                set_anim();break;
+                
             default:
                 _ground = {};
                 set_anim();break;
