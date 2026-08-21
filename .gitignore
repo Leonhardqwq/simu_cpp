@@ -6,6 +6,7 @@ __pycache__/
 .venv-release/
 .pyinstaller/
 */result.txt
+*_config.json
 
 universal_table/data
 test
