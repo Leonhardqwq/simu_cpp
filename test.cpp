@@ -182,23 +182,21 @@ void test_tmp(){
     // +88
     // 952 stay
     // 953 move
-    // 953 + 88 = 1041
-    // 1042 explode
-    // 1042+110+200 = 1352
-    // 1043 explode 1044 explode
-    // 1353
+    // 953 + 89 = 1042
+    // 1043 explode
+    // 1043+110+200 = 1353
+    // 1352  安全波长
 
     // 704.097 - 691 = 13.097
-    // +74
-    // 953 + 74 = 1027
+    // 953 + 75 = 1028
 
 }
 
 int main(){
-/*
+///*
     cal_x_extrem_both(
-        ZombieType::Gargantuar, M, false, 
-        {100, }, {}
+        ZombieType::Gargantuar, 2000, false, 
+        {11, 1566}, {}
     );
 //*/
 /*

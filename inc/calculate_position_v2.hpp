@@ -394,11 +394,11 @@ private:
     void calculate_animation() {
         // int end_frame = z.begin_frame + z.n_frames - 1;
         Reanim reanim(z, v0);
-        reanim.init_progress();
         ZombieData z_now = z;
 
         CdState state;
-        // state.slow_cd = 100000; // 测试用，始终减速
+        // state.slow_cd = 100000; // 测试用，始终减速（含初始动画进度）
+        reanim.update(state);
         size_t i = 1;
         for (; i < M; i++) {
             // dancing cheat
